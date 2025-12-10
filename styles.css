@@ -313,7 +313,7 @@ body {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* --- Animación de vibración para los iconos --- */
+/* --- Animación de vibración para los iconos de redes sociales del footer --- */
 @keyframes vibrar {
     0% {
         transform: translate(0, 0) rotate(0deg);/* Se mueve ligeramente para dar efecto de vibración */
