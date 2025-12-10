@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeFlow Studio - Consultoría Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <!-- CABECERA PRINCIPAL (Hero) -->
+    <section class="cabecera">
+        <nav class="navegacion">
+            <div class="logo">CodeFlow</div>
+            <ul class="enlaces-nav">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#llamada-accion">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="cabecera-contenido">
+            <h1 class="cabecera-titulo">Transformamos ideas en <span class="resaltado">experiencias digitales</span></h1>
+            <p class="cabecera-subtitulo">Somos una consultoría especializada en desarrollo web moderno. Creamos sitios rápidos, atractivos y que convierten visitantes en clientes.</p>
+            <a href="#llamada-accion" class="boton-cabecera">Empezar Proyecto</a>
+        </div>
+        <div class="indicador-scroll">
+            <span>Scroll</span>
+            <div class="linea-scroll"></div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS / CARACTERISTICAS -->
+    <section class="servicios" id="servicios">
+        <h2 class="titulo-seccion">¿Por qué elegirnos?</h2>
+        <div class="contenedor-tarjetas">
+            <div class="tarjeta">
+                <div class="tarjeta-icono">⚡</div>
+                <h3>Velocidad</h3>
+                <p>Sitios optimizados que cargan en menos de 2 segundos para una mejor experiencia de usuario.</p>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-icono">🎨</div>
+                <h3>Diseño Único</h3>
+                <p>Interfaces personalizadas que reflejan la identidad de tu marca y destacan frente a la competencia.</p>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-icono">📱</div>
+                <h3>100% Responsive</h3>
+                <p>Tu web se verá perfecta en cualquier dispositivo: móvil, tablet o escritorio.</p>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-icono">🚀</div>
+                <h3>SEO Optimizado</h3>
+                <p>Posicionamos tu negocio en Google para que tus clientes te encuentren fácilmente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LLAMADA A LA ACCION -->
+    <section class="llamada-accion" id="llamada-accion">
+        <h2 class="llamada-titulo">¿Listo para impulsar tu negocio?</h2>
+        <p class="llamada-texto">Contáctanos hoy y recibe una consulta gratuita para tu proyecto.</p>
+        <button class="boton-llamada" id="botonLlamada">Contáctanos Ahora</button>
+    </section>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-logo">CodeFlow Studio</div>
+            <div class="pie-info">
+                <p>📧 contacto@codeflow.es</p>
+                <p>📞 +34 612 345 678</p>
+                <p>📍 Madrid, España</p>
+            </div>
+            <div class="pie-redes">
+                <span class="icono-red" data-tooltip="LinkedIn">in</span>
+                <span class="icono-red" data-tooltip="Twitter">X</span>
+                <span class="icono-red" data-tooltip="GitHub">GH</span>
+            </div>
+        </div>
+        <p class="pie-copyright">&copy; 2025 CodeFlow Studio. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
